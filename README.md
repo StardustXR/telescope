@@ -1,4 +1,10 @@
 # telescope
+
+> [!WARNING]
+This repository is deprecated thanks to the new https://github.com/StardustXR/bootstrap/ repo, which allows for general creation of stardust setups. Telescope is now a setup in that repo.
+
+Old README kept for posterity:
+
 See the stars! Telescope is a bundled installation for the linux XR display server **Stardust XR**, that includes the [Stardust XR Server](https://github.com/StardustXR/server), [Hexagon Launcher](https://github.com/StardustXR/protostar), [Flatland](https://github.com/StardustXR/flatland), and [Black Hole](https://github.com/StardustXR/black-hole)
 
 This is the easiest way to quickly experience what Stardust XR has to offer!
